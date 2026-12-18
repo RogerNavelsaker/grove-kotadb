@@ -1,7 +1,7 @@
 version: 2
 updates:
   # Bun/npm dependencies for main application
-  - package-ecosystem: "npm"
+  - package-ecosystem: "bun"
     directory: "/app"
     schedule:
       interval: "weekly"
@@ -20,7 +20,7 @@ updates:
       include: "scope"
 
   # Bun/npm dependencies for automation tooling
-  - package-ecosystem: "npm"
+  - package-ecosystem: "bun"
     directory: "/automation"
     schedule:
       interval: "weekly"
